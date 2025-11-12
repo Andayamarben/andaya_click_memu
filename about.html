@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div id="logo">My Portfolio</div>
+    <div id="menu" onclick="toggleMenu()">☰</div>
+    <ul id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+  </nav>
+
+  
+  <section class="intro-section" id="home">
+    <div class="image-section">
+      <img src="mypic.jpg" alt="My Picture">
+    </div>
+    <div class="text-section">
+      <ul>
+        <li>NAME:<strong> Marben L. Andaya</strong></li>
+        
+        
+        <li>DATE:<strong>    Jan,14,2001<strong></li> 
+        <li>AGE:<strong>    24<strong></li>
+        <li>STATUS:<strong>   single<strong></li>
+        <li>NATIONALITY:<strong>  filipino<strong></li>
+    
+    
+      </ul>
+    </div>
+  </section>
+
+  <footer class="footer"></footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('nav-links').classList.toggle('show');
+    }
+  </script>
+</body>
+</html>
